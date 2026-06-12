@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# SQLite database (contains order history)
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp

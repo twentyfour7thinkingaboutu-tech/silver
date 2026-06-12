@@ -1,0 +1,11 @@
+# Core framework
+aiogram==3.13.1
+
+# HTTP client (used in api.py)
+aiohttp==3.10.11
+
+# Async SQLite driver
+aiosqlite==0.20.0
+
+# .env file loader
+python-dotenv==1.0.1
